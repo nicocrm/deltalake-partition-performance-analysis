@@ -1,0 +1,11 @@
+[project]
+name = "deltalake-performance-analysis"
+version = "0.1.0"
+description = "Delta Lake Performance Analysis"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.36.26",
+    "polars[deltalake,pyarrow]>=1.32.2",
+    "psutil>=7.0.0"
+]
